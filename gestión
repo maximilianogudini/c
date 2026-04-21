@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Gestión"
+git branch -M main
+git remote add origin https://github.com/maximilianogudini/c.git
+git push -u origin main
